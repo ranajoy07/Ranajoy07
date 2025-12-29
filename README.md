@@ -26,4 +26,4 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ranajoy07&show_icons=true&locale=en&layout=compact" alt="ranajoy07" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ranajoy07&show_icons=true&locale=en" alt="ranajoy07" /></p>
+<p>&nbsp;<img align="center" src="https://github.com/ranajoy07/Ranajoy07/blob/main/linkedin-svgrepo-com.svg" alt="ranajoy07" /></p>

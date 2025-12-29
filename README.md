@@ -26,4 +26,10 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ranajoy07&show_icons=true&locale=en&layout=compact" alt="ranajoy07" /></p>
 
-<p>&nbsp;<img align="center" src="https://github.com/ranajoy07/Ranajoy07/blob/main/linkedin-svgrepo-com.svg" alt="ranajoy07" /></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ranajoy-chatterjee-062b4a2b5" target="_blank">
+    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/linkedin.svg" 
+         alt="LinkedIn" width="35" height="35"/>
+  </a>
+</p>
+
